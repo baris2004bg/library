@@ -1,7 +1,8 @@
 {
   "library": "Библиотека към Народно читалище \"Баръш-2004\"",
+  "org": "Народно читалище \"Баръш-2004\"",
   "place": "град Долни чифлик",
-  "generated": "2026-12-03",
+  "generated": "2026-12-07",
   "items": [
     {"inv":1737,"a":"","t":"10 Bulgar Kadın Şair","s":"","c":"Plovdiv","p":"Janet 45 Yayınevi","y":"2006","v":"книга","l":"турски","u":"","g":"","o":"Поезия","k":"","n":"","cv":"https://www.book.store.bg/prdimg/31115/10-bulgar-kadin-sair.jpg","av":1,"d":"2026-01-01","i":"9789544912710"},
     {"inv":817,"a":"Rückblicke-Einblicke-Ausblicke","t":"100 Jahre Dunckestrabe 64","s":"","c":"","p":"","y":"","v":"книга","l":"немски","u":"","g":"","o":"Справочна","k":"","n":"","cv":"","av":1,"d":"2026-01-01","i":""},
@@ -868,6 +869,7 @@
     {"inv":1334,"a":"Halit Ziya Uşaklıgil","t":"Mavi ve Siyah","s":"","c":"İstanbul","p":"Dergâh Yayınları","y":"2021","v":"книга","l":"Турски","u":"","g":"","o":"Класическа","k":"","n":"","cv":"","av":1,"d":"2026-01-01","i":"9789759957254"},
     {"inv":2192,"a":"Alagöz, Sabri","t":"Mazlumlar ve Mankurtlar","s":"","c":"Sofya","p":"\"XXI. Yüzyıl\" Türk Kültür Merkezi Yayınları","y":"2024","v":"книга","l":"турски","u":"323.1","g":"323.1","o":"за възрастни","k":"","n":"","cv":"https://kulturk.bg/wp-content/uploads/2024/12/Mazlumlar-Mankurtlar.jpg","av":1,"d":"2025-01-09","i":"9786199015742","pg":"844"},
     {"inv":705,"a":"Resmiye Mümün","t":"Medine Gülü","s":"","c":"Kırcaali","p":"Yazar","y":"2019","v":"книга","l":"турски","u":"","g":"","o":"Поезия","k":"","n":"","cv":"","av":1,"d":"2026-01-01","i":"9786197240658"},
+    {"inv":2208,"a":"Resmiye Mümün","t":"Medine Gülü","s":"Şiirler, Hatıralar","c":"Хасково","p":"Poligraf Yug AD","y":"2026","v":"книга","l":"турски","u":"","g":"","o":"за възрастни","k":"","n":"","cv":"","av":1,"d":"2026-12-03","i":"9786197240658"},
     {"inv":1221,"a":"Naci Kaşif Kıcıman","t":"Medine Müdafaası","s":"","c":"İstanbul","p":"Sebil Yayınevi","y":"1994","v":"книга","l":"Турски","u":"","g":"","o":"История","k":"","n":"","cv":"","av":1,"d":"2026-01-01","i":"9757480495"},
     {"inv":578,"a":"İsmail Cambazov","t":"Medresetü'n-Nüvvab","s":"Anılar-Belgeler","c":"Sofya","p":"Ahmed Davudoğlu Vakfı","y":"2005","v":"книга","l":"турски","u":"","g":"","o":"История","k":"Islam, Islamic education, History, Turks, Muslims, Medreset ün-Nüvvab (Sofia, Bulgaria)","n":"","cv":"","av":1,"d":"2026-01-01","i":"9549134912","pg":"194"},
     {"inv":839,"a":"Kuntay, Mithat Cemal","t":"Mehmed Akif","s":"Hayatı, Seciyesi, Sanatı","c":"İstanbul","p":"Timaş Yayınları","y":"2012","v":"книга","l":"турски","u":"","g":"","o":"Биография","k":"","n":"","cv":"https://covers.openlibrary.org/b/id/12114050-L.jpg","av":1,"d":"2026-01-01","i":"9786051141305","pg":"464"},
